@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   fill="none"
+   stroke="#e8e4dc"
+   stroke-linecap="round"
+   stroke-linejoin="round"
+   stroke-width="2"
+   version="1.1"
+   viewBox="0 0 24 24"
+   id="svg4"
+   sodipodi:docname="icon_dependencies.svg"
+   inkscape:version="1.4.2 (f4327f4, 2025-05-13)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs4" />
+  <sodipodi:namedview
+     id="namedview4"
+     pagecolor="#505050"
+     bordercolor="#eeeeee"
+     borderopacity="1"
+     inkscape:showpageshadow="0"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#505050"
+     inkscape:zoom="35.031248"
+     inkscape:cx="16.642284"
+     inkscape:cy="16.770741"
+     inkscape:window-width="3440"
+     inkscape:window-height="1369"
+     inkscape:window-x="2552"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg4" />
+  <g
+     fill="none"
+     stroke="#e8e4dc"
+     stroke-linecap="square"
+     id="g4">
+    <path
+       d="m10 8 4 2"
+       style="paint-order:stroke markers fill"
+       id="path1" />
+    <path
+       d="m10 16 4-2"
+       style="paint-order:stroke markers fill"
+       id="path2" />
+    <circle
+       cx="6"
+       cy="6"
+       r="3"
+       style="paint-order:stroke markers fill"
+       id="circle2" />
+    <circle
+       cx="6"
+       cy="18"
+       r="3"
+       style="paint-order:stroke markers fill"
+       id="circle3" />
+    <circle
+       cx="18"
+       cy="12"
+       r="3"
+       style="paint-order:stroke markers fill"
+       id="circle4" />
+  </g>
+</svg>
